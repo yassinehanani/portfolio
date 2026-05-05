@@ -1,0 +1,98 @@
+/* Custom Cursor styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #F9FAFB;
+    color: #111827;
+    cursor: none; /* Hide default cursor */
+}
+
+a, button, .brutal-card, .brutal-btn {
+    cursor: none; /* Hide cursor on interactables too */
+}
+
+/* Custom Cursor Elements */
+.cursor-dot,
+.cursor-outline {
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    z-index: 9999;
+    pointer-events: none;
+}
+
+.cursor-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #ea580c;
+}
+
+.cursor-outline {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #000;
+    transition: width 0.2s, height 0.2s, background-color 0.2s;
+}
+
+/* Cursor interaction state */
+.cursor-outline.hovering {
+    width: 60px;
+    height: 60px;
+    background-color: rgba(234, 88, 12, 0.1);
+    border-color: #ea580c;
+}
+
+/* Neo-brutalism Utilities */
+.brutal-border {
+    border: 2px solid #000;
+    box-shadow: 4px 4px 0px 0px #000;
+    transition: all 0.2s ease-in-out;
+}
+
+.brutal-border:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px 0px #000;
+}
+
+.brutal-btn {
+    border: 2px solid #000;
+    box-shadow: 4px 4px 0px 0px #000;
+    transition: all 0.2s ease-in-out;
+}
+
+.brutal-btn:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 0px 0px 0px 0px #000;
+}
+
+.brutal-card {
+    background-color: #ffffff;
+    border: 2px solid #000;
+}
+
+/* Motion Animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+
+/* Responsive adjustments for cursor */
+@media (max-width: 768px) {
+    body, a, button, .brutal-card, .brutal-btn {
+        cursor: auto;
+    }
+    .cursor-dot, .cursor-outline {
+        display: none;
+    }
+}
