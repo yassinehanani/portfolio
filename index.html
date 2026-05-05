@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hanani Yassine | Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F9FAFB;
+            color: #111827;
+        }
+
+        /* Neo-brutalism Utilities */
+        .brutal-border {
+            border: 2px solid #000;
+            box-shadow: 4px 4px 0px 0px #000;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .brutal-border:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px 0px #000;
+        }
+
+        .brutal-btn {
+            border: 2px solid #000;
+            box-shadow: 4px 4px 0px 0px #000;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .brutal-btn:hover {
+            transform: translate(2px, 2px);
+            box-shadow: 0px 0px 0px 0px #000;
+        }
+
+        .brutal-card {
+            background-color: #ffffff;
+            border: 2px solid #000;
+        }
+
+        /* Motion Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .delay-100 {
+            transition-delay: 100ms;
+        }
+
+        .delay-200 {
+            transition-delay: 200ms;
+        }
+
+        .delay-300 {
+            transition-delay: 300ms;
+        }
+    </style>
+</head>
+
+<body class="antialiased min-h-screen flex flex-col items-center selection:bg-orange-600 selection:text-white">
+
+    <!-- Container -->
+    <main class="max-w-5xl w-full px-4 sm:px-6 lg:px-8 py-12 flex flex-col gap-20">
+
+        <!-- Hero Section -->
+        <header class="flex flex-col md:flex-row items-center justify-between gap-12 mt-8 md:mt-12 reveal">
+            <div class="flex flex-col items-start gap-6 flex-1">
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight">
+                    Hanani Yassine <br>
+                    <span class="text-orange-600 block mt-2">Polyvalence, Rigueur & Multilinguisme.</span>
+                </h1>
+                <p class="text-xl md:text-2xl max-w-2xl text-gray-700 font-medium leading-relaxed">
+                    Étudiant en LEA à l'UGA et bilingue Franco-Italien. J'allie une approche terrain solide à
+                    d'excellentes compétences relationnelles.
+                </p>
+                <a href="#contact"
+                    class="brutal-btn bg-orange-600 text-white px-8 py-4 text-lg font-bold uppercase tracking-wide mt-6 flex items-center gap-3 hover:scale-105">
+                    Disponible Immédiatement
+                    <i data-lucide="arrow-right" class="w-6 h-6"></i>
+                </a>
+            </div>
+            <div class="relative w-64 h-64 md:w-80 md:h-80 shrink-0 reveal delay-200">
+                <div
+                    class="absolute inset-0 bg-orange-600 brutal-border translate-x-3 translate-y-3 md:translate-x-4 md:translate-y-4">
+                </div>
+                <img src="avatar.png" alt="Portrait de Hanani Yassine"
+                    class="absolute inset-0 w-full h-full object-cover brutal-border bg-white" />
+            </div>
+        </header>
+
+        <!-- Profil & Compétences (Bento Grid) -->
+        <section class="reveal">
+            <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                <i data-lucide="zap" class="text-orange-600 w-8 h-8"></i>
+                Profil & Formation
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[minmax(180px,auto)]">
+                <!-- Formations -->
+                <div class="brutal-border brutal-card p-6 md:col-span-2 flex flex-col justify-center">
+                    <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                        <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                        Parcours Académique
+                    </h3>
+                    <div class="flex flex-col gap-6">
+                        <div class="border-l-4 border-orange-600 pl-4 relative">
+                            <div class="absolute -left-1.5 top-2 w-2 h-2 rounded-full bg-orange-600"></div>
+                            <p class="font-bold text-xl">Licence LEA</p>
+                            <p class="text-gray-600 font-medium">Université Grenoble Alpes (UGA)</p>
+                        </div>
+                        <div class="border-l-4 border-black pl-4 relative">
+                            <div class="absolute -left-1.5 top-2 w-2 h-2 rounded-full bg-black"></div>
+                            <p class="font-bold text-xl">Baccalauréat STMG</p>
+                            <p class="text-gray-600 font-medium">Spécialité Gestion & Finance</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Atouts 1 -->
+                <div
+                    class="brutal-border brutal-card bg-orange-50 p-6 flex flex-col justify-center items-center text-center">
+                    <i data-lucide="heart-handshake" class="w-12 h-12 text-orange-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Relation Client</h3>
+                    <p class="text-gray-700 font-medium">Sens du contact, écoute active et conseil personnalisé.</p>
+                </div>
+
+                <!-- Atouts 2 -->
+                <div class="brutal-border brutal-card p-6 flex flex-col justify-center items-center text-center">
+                    <i data-lucide="boxes" class="w-12 h-12 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Gestion de Flux</h3>
+                    <p class="text-gray-700 font-medium">Organisation, rigueur et optimisation logistique.</p>
+                </div>
+
+                <!-- Atouts 3 -->
+                <div
+                    class="brutal-border brutal-card p-6 md:col-span-2 bg-black text-white flex flex-col justify-center relative overflow-hidden">
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold mb-3 flex items-center gap-2">
+                            <i data-lucide="check-circle-2" class="w-7 h-7 text-orange-500"></i>
+                            Polyvalence
+                        </h3>
+                        <p class="text-gray-300 text-lg font-medium max-w-lg">
+                            Capacité d'adaptation rapide à de nouveaux environnements de travail et polyvalence
+                            opérationnelle éprouvée sur le terrain.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expériences (Timeline) -->
+        <section class="reveal delay-100">
+            <h2 class="text-3xl font-bold mb-10 flex items-center gap-3">
+                <i data-lucide="briefcase" class="text-orange-600 w-8 h-8"></i>
+                Expériences Terrain
+            </h2>
+
+            <div class="relative border-l-4 border-black ml-4 md:ml-6 space-y-12 pb-4">
+
+                <!-- JD Sports -->
+                <div class="relative pl-10 md:pl-14">
+                    <div
+                        class="absolute -left-[14px] top-1 w-6 h-6 rounded-full bg-orange-600 border-4 border-black z-10">
+                    </div>
+                    <h3 class="text-2xl font-bold">Vente & Conseil</h3>
+                    <p class="text-lg font-bold text-orange-600 mt-1">JD Sports</p>
+                    <p class="mt-3 text-gray-700 text-lg font-medium max-w-2xl leading-relaxed">
+                        Accueil, conseil personnalisé, fidélisation de la clientèle et gestion des encaissements dans un
+                        environnement dynamique et exigeant.
+                    </p>
+                </div>
+
+                <!-- E.Leclerc -->
+                <div class="relative pl-10 md:pl-14">
+                    <div class="absolute -left-[14px] top-1 w-6 h-6 rounded-full bg-white border-4 border-black z-10">
+                    </div>
+                    <h3 class="text-2xl font-bold">Logistique & Gestion de Flux</h3>
+                    <p class="text-lg font-bold text-gray-700 mt-1">E.Leclerc</p>
+                    <p class="mt-3 text-gray-700 text-lg font-medium max-w-2xl leading-relaxed">
+                        Réception des marchandises, optimisation de l'espace de stockage, maintien de la chaîne du froid
+                        et gestion rigoureuse des stocks.
+                    </p>
+                </div>
+
+                <!-- Commerce de Proximité -->
+                <div class="relative pl-10 md:pl-14">
+                    <div class="absolute -left-[14px] top-1 w-6 h-6 rounded-full bg-white border-4 border-black z-10">
+                    </div>
+                    <h3 class="text-2xl font-bold">Commerce de Proximité</h3>
+                    <p class="text-lg font-bold text-gray-700 mt-1">Vente directe</p>
+                    <p class="mt-3 text-gray-700 text-lg font-medium max-w-2xl leading-relaxed">
+                        Développement de compétences relationnelles fortes, gestion des imprévus et réponse directe aux
+                        besoins locaux en totale autonomie.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Grille inférieure : Langues & Centres d'intérêt -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 reveal delay-200">
+
+            <!-- Langues -->
+            <section>
+                <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                    <i data-lucide="languages" class="text-orange-600 w-8 h-8"></i>
+                    Langues
+                </h2>
+                <div class="space-y-5">
+                    <div
+                        class="brutal-border brutal-card p-5 flex justify-between items-center bg-white border-l-8 border-l-orange-600">
+                        <span class="font-bold text-xl">Italien</span>
+                        <span
+                            class="bg-black text-white px-4 py-1.5 text-sm font-bold uppercase tracking-wider">Maternel</span>
+                    </div>
+                    <div
+                        class="brutal-border brutal-card p-5 flex justify-between items-center bg-white border-l-8 border-l-orange-600">
+                        <span class="font-bold text-xl">Français</span>
+                        <span
+                            class="bg-black text-white px-4 py-1.5 text-sm font-bold uppercase tracking-wider">Courant</span>
+                    </div>
+                    <div class="brutal-border brutal-card p-5 flex justify-between items-center bg-white">
+                        <span class="font-bold text-xl">Anglais</span>
+                        <span
+                            class="bg-gray-200 text-black border-2 border-black px-4 py-1.5 text-sm font-bold uppercase tracking-wider">Universitaire</span>
+                    </div>
+                    <div class="brutal-border brutal-card p-5 flex justify-between items-center bg-white">
+                        <span class="font-bold text-xl">Arabe</span>
+                        <span
+                            class="bg-gray-200 text-black border-2 border-black px-4 py-1.5 text-sm font-bold uppercase tracking-wider">Bases</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Centres d'intérêt -->
+            <section>
+                <h2 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                    <i data-lucide="compass" class="text-orange-600 w-8 h-8"></i>
+                    Intérêts
+                </h2>
+                <div class="grid grid-cols-2 gap-5 h-[calc(100%-4.5rem)]">
+                    <div
+                        class="brutal-border brutal-card p-6 flex flex-col items-center justify-center gap-3 text-center bg-white hover:bg-orange-50 cursor-default">
+                        <i data-lucide="dribbble" class="w-10 h-10 text-orange-600"></i>
+                        <span class="font-bold text-lg">Football</span>
+                    </div>
+                    <div
+                        class="brutal-border brutal-card p-6 flex flex-col items-center justify-center gap-3 text-center bg-white hover:bg-orange-50 cursor-default">
+                        <i data-lucide="dumbbell" class="w-10 h-10 text-orange-600"></i>
+                        <span class="font-bold text-lg">Musculation</span>
+                    </div>
+                    <div
+                        class="brutal-border brutal-card p-6 flex flex-col items-center justify-center gap-3 text-center bg-white hover:bg-orange-50 cursor-default">
+                        <i data-lucide="shirt" class="w-10 h-10 text-orange-600"></i>
+                        <span class="font-bold text-lg">Mode</span>
+                    </div>
+                    <div
+                        class="brutal-border brutal-card p-6 flex flex-col items-center justify-center gap-3 text-center bg-white hover:bg-orange-50 cursor-default">
+                        <i data-lucide="globe-2" class="w-10 h-10 text-orange-600"></i>
+                        <span class="font-bold text-lg leading-tight">Échanges<br>Linguistiques</span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- Contact & Footer -->
+        <footer id="contact"
+            class="brutal-border brutal-card p-8 md:p-14 mb-12 bg-black text-white flex flex-col items-center text-center gap-8 mt-6 reveal delay-300">
+            <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight">Prêt à collaborer ?</h2>
+            <p class="text-gray-300 max-w-2xl text-xl font-medium">
+                Je suis basé à Grenoble, France, et ouvert à de nouvelles opportunités. Discutons de la manière dont je
+                peux apporter ma rigueur et mon énergie à votre équipe.
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-6 mt-4 w-full sm:w-auto">
+                <a href="mailto:contact@example.com"
+                    class="brutal-btn bg-white text-black px-8 py-4 text-lg font-bold uppercase tracking-wide flex items-center justify-center gap-3">
+                    <i data-lucide="mail" class="w-6 h-6"></i> Me Contacter
+                </a>
+                <a href="#"
+                    class="brutal-btn bg-orange-600 text-white px-8 py-4 text-lg font-bold uppercase tracking-wide flex items-center justify-center gap-3">
+                    <i data-lucide="linkedin" class="w-6 h-6"></i> LinkedIn
+                </a>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Intersection Observer for Scroll Animations
+        document.addEventListener("DOMContentLoaded", () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        // Stop observing once animated
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1, // Trigger when 10% is visible
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            reveals.forEach(reveal => {
+                observer.observe(reveal);
+            });
+        });
+    </script>
+</body>
+
+</html>
