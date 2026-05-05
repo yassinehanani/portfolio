@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,303 +14,323 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body class="antialiased min-h-screen flex flex-col items-center selection:bg-orange-600 selection:text-white">
 
-<!-- Custom Cursor Elements -->
-<div class="cursor-dot"></div>
-<div class="cursor-outline"></div>
+    <!-- Custom Cursor Elements -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
 
-<!-- Top Alert Banner -->
-<div class="w-full bg-orange-600 text-white font-bold text-center py-2 text-sm sm:text-base tracking-wide z-50 relative">
-    🚀 Disponible pour Job Étudiant (immédiat) & Stage en Avril 2027
-</div>
-
-<!-- Navigation Bar -->
-<nav class="w-full max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4 border-b-2 border-black sticky top-0 bg-[#F9FAFB] z-40">
-    <div class="font-extrabold text-2xl tracking-tighter uppercase">
-        Yassine <span class="text-orange-600">Hanani</span>
+    <!-- Top Alert Banner -->
+    <div
+        class="w-full bg-orange-600 text-white font-bold text-center py-2 text-sm sm:text-base tracking-wide z-50 relative">
+        Disponible pour Job Étudiant (immédiat) & Stage en Avril 2027
     </div>
-    <ul class="flex flex-wrap justify-center gap-4 md:gap-8 font-bold text-sm md:text-base">
-        <li><a href="#accueil" class="hover:text-orange-600 transition-colors">Accueil</a></li>
-        <li><a href="#parcours" class="hover:text-orange-600 transition-colors">Mon Parcours</a></li>
-        <li><a href="#experiences" class="hover:text-orange-600 transition-colors">Expériences</a></li>
-        <li><a href="#expertise" class="hover:text-orange-600 transition-colors">Expertise</a></li>
-        <li><a href="#contact" class="hover:text-orange-600 transition-colors">Contact</a></li>
-    </ul>
-    <a href="cv/CV_Yassine_Hanani.pdf" target="_blank" class="brutal-btn bg-black text-white px-4 py-2 font-bold text-sm flex items-center gap-2 hover:bg-orange-600 hover:text-white hover:border-orange-600">
-        <i data-lucide="download" class="w-4 h-4"></i> Curriculum
-    </a>
-</nav>
 
-<!-- Main Container -->
-<main class="max-w-6xl w-full px-4 sm:px-6 py-12 flex flex-col gap-24">
+    <!-- Navigation Bar -->
+    <nav
+        class="w-full max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4 border-b-2 border-black sticky top-0 bg-[#F9FAFB] z-40">
+        <div class="font-extrabold text-2xl tracking-tighter uppercase">
+            Yassine <span class="text-orange-600">Hanani</span>
+        </div>
+        <ul class="flex flex-wrap justify-center gap-4 md:gap-8 font-bold text-sm md:text-base">
+            <li><a href="#accueil" class="hover:text-orange-600 transition-colors">Accueil</a></li>
+            <li><a href="#parcours" class="hover:text-orange-600 transition-colors">Mon Parcours</a></li>
+            <li><a href="#experiences" class="hover:text-orange-600 transition-colors">Expériences</a></li>
+            <li><a href="#expertise" class="hover:text-orange-600 transition-colors">Compétences</a></li>
+            <li><a href="#contact" class="hover:text-orange-600 transition-colors">Contact</a></li>
+        </ul>
+        <a href="cv/CV_Yassine_Hanani.pdf" target="_blank"
+            class="brutal-btn bg-black text-white px-4 py-2 font-bold text-sm flex items-center gap-2 hover:bg-orange-600 hover:text-white hover:border-orange-600">
+            <i data-lucide="download" class="w-4 h-4"></i> Curriculum
+        </a>
+    </nav>
 
-    <!-- Hero Section -->
-    <section id="accueil" class="flex flex-col md:flex-row items-center justify-between gap-12 mt-8 reveal">
-        <div class="flex flex-col items-start gap-6 flex-1">
-            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight uppercase">
-                Développeur<br>
-                <span class="text-orange-600 block mt-2 text-4xl md:text-6xl">De Business &</span>
-                <span class="block text-4xl md:text-6xl">Relations.</span>
-            </h1>
-            <p class="text-xl md:text-2xl max-w-2xl text-gray-700 font-medium leading-relaxed">
-                Basé à Grenoble, né en Italie. Étudiant en Licence LEA à l'UGA, je construis ma voie vers l'Ingénierie d'Affaires et le Master en Marketing International.
-            </p>
-            <div class="flex flex-wrap gap-4 mt-4">
-                <a href="#experiences" class="brutal-btn bg-orange-600 text-white px-8 py-4 text-lg font-bold tracking-wide flex items-center gap-3">
-                    Découvrir mes réalisations
-                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
-                </a>
-                <a href="#contact" class="brutal-btn bg-white text-black px-8 py-4 text-lg font-bold tracking-wide flex items-center gap-3">
-                    Entrer en contact
-                </a>
-            </div>
-        </div>
-        <div class="relative w-64 h-64 md:w-80 md:h-80 shrink-0 reveal delay-200">
-            <!-- Stat box 1 -->
-            <div class="absolute -top-6 -right-6 bg-white brutal-border p-4 z-20 transform rotate-6 hidden sm:block">
-                <span class="block text-3xl font-black text-orange-600">4</span>
-                <span class="block text-sm font-bold uppercase">Langues</span>
-            </div>
-            <!-- Stat box 2 -->
-            <div class="absolute -bottom-6 -left-6 bg-black text-white brutal-border p-4 z-20 transform -rotate-3 hidden sm:block">
-                <span class="block text-3xl font-black">2027</span>
-                <span class="block text-sm font-bold uppercase">Master Mkg</span>
-            </div>
-            <div class="absolute inset-0 bg-orange-600 brutal-border translate-x-4 translate-y-4"></div>
-            <img src="img/avatar.png" alt="Portrait de Yassine" class="absolute inset-0 w-full h-full object-cover brutal-border bg-white" />
-        </div>
-    </section>
+    <!-- Main Container -->
+    <main class="max-w-6xl w-full px-4 sm:px-6 py-12 flex flex-col gap-24">
 
-    <!-- Mon Parcours -->
-    <section id="parcours" class="reveal">
-        <div class="flex items-center gap-4 mb-10">
-            <span class="text-5xl font-black text-gray-300">01</span>
-            <h2 class="text-4xl font-extrabold uppercase">Mon Parcours</h2>
-        </div>
-        
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div class="md:col-span-2 space-y-6 text-lg text-gray-800 font-medium leading-relaxed">
-                <h3 class="text-3xl font-bold text-black">Manager & Stratège en formation</h3>
-                <p>
-                    Étudiant dynamique de 19 ans en Licence LEA (Langues Étrangères Appliquées) à l'Université Grenoble Alpes, titulaire d'un baccalauréat STMG (Gestion/Finance) avec mention. Je me forme aux dynamiques du commerce international, à la gestion d'entreprise et à la communication multilingue.
+        <!-- Hero Section -->
+        <section id="accueil" class="flex flex-col md:flex-row items-center justify-between gap-12 mt-8 reveal">
+            <div class="flex flex-col items-start gap-6 flex-1">
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight uppercase">
+                    Commerce &<br>
+                    <span class="text-orange-600 block mt-2 text-4xl md:text-6xl">Marketing</span>
+                    <span class="block text-4xl md:text-6xl">International.</span>
+                </h1>
+                <p class="text-xl md:text-2xl max-w-2xl text-gray-700 font-medium leading-relaxed">
+                    Basé à Grenoble, né en Italie. Étudiant en Licence LEA à l'UGA, j'allie la maîtrise des langues
+                    étrangères et du commerce pour intégrer un Master en Marketing International.
                 </p>
-                <p>
-                    Mon parcours, très axé sur le terrain, m'a permis de développer un relationnel fort, une grande capacité d'adaptation et une rigueur logistique. Je cherche aujourd'hui à mettre mon énergie au service de défis concrets.
+                <div class="flex flex-wrap gap-4 mt-4">
+                    <a href="#experiences"
+                        class="brutal-btn bg-orange-600 text-white px-8 py-4 text-lg font-bold tracking-wide flex items-center gap-3">
+                        Découvrir mes réalisations
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#contact"
+                        class="brutal-btn bg-white text-black px-8 py-4 text-lg font-bold tracking-wide flex items-center gap-3">
+                        Entrer en contact
+                    </a>
+                </div>
+            </div>
+            <div class="relative w-64 h-64 md:w-80 md:h-80 shrink-0 reveal delay-200">
+                <!-- Stat box 1 -->
+                <div
+                    class="absolute -top-6 -right-6 bg-white brutal-border p-4 z-20 transform rotate-6 hidden sm:block">
+                    <span class="block text-3xl font-black text-orange-600">4</span>
+                    <span class="block text-sm font-bold uppercase">Langues</span>
+                </div>
+                <!-- Stat box 2 -->
+                <div
+                    class="absolute -bottom-6 -left-6 bg-black text-white brutal-border p-4 z-20 transform -rotate-3 hidden sm:block">
+                    <span class="block text-3xl font-black">2027</span>
+                    <span class="block text-sm font-bold uppercase">Master Mkg</span>
+                </div>
+                <div class="absolute inset-0 bg-orange-600 brutal-border translate-x-4 translate-y-4"></div>
+                <img src="img/avatar.png" alt="Portrait de Yassine"
+                    class="absolute inset-0 w-full h-full object-cover brutal-border bg-white" />
+            </div>
+        </section>
+
+        <!-- Mon Parcours -->
+        <section id="parcours" class="reveal">
+            <div class="flex items-center gap-4 mb-10">
+                <span class="text-5xl font-black text-gray-300">01</span>
+                <h2 class="text-4xl font-extrabold uppercase">Mon Parcours</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="md:col-span-2 space-y-6 text-lg text-gray-800 font-medium leading-relaxed">
+                    <h3 class="text-3xl font-bold text-black">Manager & Stratège en formation</h3>
+                    <p>
+                        Étudiant dynamique de 19 ans en Licence LEA (Langues Étrangères Appliquées) à l'Université
+                        Grenoble Alpes, titulaire d'un baccalauréat STMG (Gestion/Finance) avec mention. Je me forme aux
+                        dynamiques du commerce international, à la gestion d'entreprise et à la communication
+                        multilingue.
+                    </p>
+                    <p>
+                        Mon parcours, très axé sur le terrain, m'a permis de développer un relationnel fort, une grande
+                        capacité d'adaptation et une rigueur logistique. Je cherche aujourd'hui à mettre mon énergie au
+                        service de défis concrets.
+                    </p>
+                </div>
+                <div class="brutal-border brutal-card p-6 flex flex-col gap-4 bg-orange-50">
+                    <div>
+                        <span class="block text-xs uppercase font-bold text-gray-500">Âge</span>
+                        <span class="block text-lg font-bold">19 ans</span>
+                    </div>
+                    <div class="border-t-2 border-black pt-4">
+                        <span class="block text-xs uppercase font-bold text-gray-500">Localisation</span>
+                        <span class="block text-lg font-bold">Grenoble, FR</span>
+                    </div>
+                    <div class="border-t-2 border-black pt-4">
+                        <span class="block text-xs uppercase font-bold text-gray-500">Formation Actuelle</span>
+                        <span class="block text-lg font-bold">Licence LEA (UGA)</span>
+                    </div>
+                    <div class="border-t-2 border-black pt-4">
+                        <span class="block text-xs uppercase font-bold text-gray-500">Disponibilité</span>
+                        <span class="block text-lg font-bold text-orange-600">Immédiate (Job) & Avril 2027
+                            (Stage)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projets / Expériences -->
+        <section id="experiences" class="reveal delay-100">
+            <div class="flex items-center gap-4 mb-10">
+                <span class="text-5xl font-black text-gray-300">02</span>
+                <h2 class="text-4xl font-extrabold uppercase">Expériences Clés</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Carte 1 -->
+                <div
+                    class="brutal-border brutal-card flex flex-col h-full hover:bg-orange-600 hover:text-white transition-colors group">
+                    <div class="p-6 border-b-2 border-black group-hover:border-white flex justify-between items-center">
+                        <h3 class="text-2xl font-black">Vente & Conseil</h3>
+                        <span
+                            class="font-bold border-2 border-black px-2 py-1 text-sm group-hover:border-white">2024</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col gap-4">
+                        <p class="font-bold text-xl">JD Sports</p>
+                        <p class="font-medium flex-1">Gestion complète de la relation client dans un environnement
+                            exigeant. Conseil personnalisé, encaissements et fidélisation.</p>
+                        <div class="flex gap-2 flex-wrap mt-4">
+                            <span class="bg-black text-white px-3 py-1 text-xs font-bold uppercase">Relationnel</span>
+                            <span class="bg-black text-white px-3 py-1 text-xs font-bold uppercase">Commerce</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte 2 -->
+                <div
+                    class="brutal-border brutal-card flex flex-col h-full hover:bg-black hover:text-white transition-colors group">
+                    <div class="p-6 border-b-2 border-black group-hover:border-white flex justify-between items-center">
+                        <h3 class="text-2xl font-black">Gestion Logistique</h3>
+                        <span
+                            class="font-bold border-2 border-black px-2 py-1 text-sm group-hover:border-white">2023</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col gap-4">
+                        <p class="font-bold text-xl">E.Leclerc</p>
+                        <p class="font-medium flex-1">Optimisation des flux de marchandises, réception, gestion des
+                            stocks et maintien strict de la chaîne du froid.</p>
+                        <div class="flex gap-2 flex-wrap mt-4">
+                            <span class="bg-orange-600 text-white px-3 py-1 text-xs font-bold uppercase">Rigueur</span>
+                            <span
+                                class="bg-orange-600 text-white px-3 py-1 text-xs font-bold uppercase">Organisation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte 3 -->
+                <div
+                    class="brutal-border brutal-card flex flex-col h-full hover:bg-gray-100 transition-colors group md:col-span-2">
+                    <div class="p-6 border-b-2 border-black flex justify-between items-center">
+                        <h3 class="text-2xl font-black">Vente Directe</h3>
+                        <span class="font-bold border-2 border-black px-2 py-1 text-sm">2022</span>
+                    </div>
+                    <div class="p-6 flex flex-col md:flex-row gap-8 items-start">
+                        <div class="flex-1">
+                            <p class="font-bold text-xl mb-4">Commerce de Proximité</p>
+                            <p class="font-medium text-gray-700">Une expérience fondamentale qui a forgé mon autonomie.
+                                Apprentissage de la gestion des imprévus et réponse directe aux besoins locaux en temps
+                                réel.</p>
+                        </div>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="border-2 border-black px-3 py-1 text-xs font-bold uppercase">Autonomie</span>
+                            <span
+                                class="border-2 border-black px-3 py-1 text-xs font-bold uppercase">Adaptabilité</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Compétences & Langues -->
+        <section id="expertise" class="reveal delay-200">
+            <div class="flex items-center gap-4 mb-10">
+                <span class="text-5xl font-black text-gray-300">03</span>
+                <h2 class="text-4xl font-extrabold uppercase">Compétences & Atouts</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+
+
+                <!-- Soft Skills -->
+                <div class="brutal-border brutal-card p-6 flex flex-col gap-4">
+                    <div class="w-12 h-12 bg-orange-600 text-white rounded-full flex items-center justify-center mb-2">
+                        <i data-lucide="brain"></i>
+                    </div>
+                    <h3 class="font-black text-xl border-b-2 border-black pb-2">Soft Skills</h3>
+                    <ul class="space-y-2 font-bold text-gray-800">
+                        <li>Polyvalence</li>
+                        <li>Adaptabilité</li>
+                        <li>Rigueur Logistique</li>
+                        <li>Travail d'équipe</li>
+                    </ul>
+                </div>
+
+                <!-- Langues -->
+                <div class="brutal-border brutal-card p-6 flex flex-col gap-4 md:col-span-2">
+                    <div class="w-12 h-12 border-2 border-black rounded-full flex items-center justify-center mb-2">
+                        <i data-lucide="languages"></i>
+                    </div>
+                    <h3 class="font-black text-xl border-b-2 border-black pb-2">Langues</h3>
+                    <div class="grid grid-cols-2 gap-4 mt-2">
+                        <div class="flex flex-col">
+                            <span class="text-2xl mb-1">🇮🇹</span>
+                            <span class="font-black">Italien</span>
+                            <span class="text-sm font-bold text-gray-500">Natif / Maternel</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-2xl mb-1">🇫🇷</span>
+                            <span class="font-black">Français</span>
+                            <span class="text-sm font-bold text-gray-500">Courant / Natif</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-2xl mb-1">🇬🇧</span>
+                            <span class="font-black">Anglais</span>
+                            <span class="text-sm font-bold text-orange-600">B2 / Universitaire</span>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-2xl mb-1">🇸🇦</span>
+                            <span class="font-black">Arabe</span>
+                            <span class="text-sm font-bold text-gray-500">Notions de Base</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Centres d'Intérêt -->
+            <h3 class="text-2xl font-extrabold uppercase mt-12 mb-6">Centres d'Intérêt</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="brutal-border brutal-card p-4 flex items-center gap-3 bg-white">
+                    <span class="text-3xl">⚽</span>
+                    <span class="font-bold">Football</span>
+                </div>
+                <div class="brutal-border brutal-card p-4 flex items-center gap-3 bg-white">
+                    <span class="text-3xl">💪</span>
+                    <span class="font-bold">Musculation</span>
+                </div>
+                <div class="brutal-border brutal-card p-4 flex items-center gap-3 bg-white">
+                    <span class="text-3xl">👕</span>
+                    <span class="font-bold">Mode</span>
+                </div>
+                <div class="brutal-border brutal-card p-4 flex items-center gap-3 bg-white">
+                    <span class="text-3xl">🌍</span>
+                    <span class="font-bold leading-tight">Échanges<br>Linguistiques</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="w-full bg-black text-white mt-12 border-t-8 border-orange-600 reveal delay-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 flex flex-col md:flex-row justify-between items-start gap-12">
+            <div class="flex-1">
+                <h2 class="text-5xl font-extrabold tracking-tight mb-6">Travaillons<br>Ensemble</h2>
+                <p class="text-gray-400 text-lg max-w-md font-medium mb-8">
+                    Je suis actuellement à la recherche d'un <strong class="text-white">job étudiant (temps plein
+                        jusqu'en septembre, puis week-ends)</strong> ainsi que d'un <strong class="text-white">stage
+                        pour avril 2027</strong>. N'hésitez pas à me contacter.
                 </p>
-            </div>
-            <div class="brutal-border brutal-card p-6 flex flex-col gap-4 bg-orange-50">
-                <div>
-                    <span class="block text-xs uppercase font-bold text-gray-500">Âge</span>
-                    <span class="block text-lg font-bold">19 ans</span>
-                </div>
-                <div class="border-t-2 border-black pt-4">
-                    <span class="block text-xs uppercase font-bold text-gray-500">Localisation</span>
-                    <span class="block text-lg font-bold">Grenoble, FR</span>
-                </div>
-                <div class="border-t-2 border-black pt-4">
-                    <span class="block text-xs uppercase font-bold text-gray-500">Formation Actuelle</span>
-                    <span class="block text-lg font-bold">Licence LEA (UGA)</span>
-                </div>
-                <div class="border-t-2 border-black pt-4">
-                    <span class="block text-xs uppercase font-bold text-gray-500">Disponibilité</span>
-                    <span class="block text-lg font-bold text-orange-600">Immédiate (Job) & Avril 2027 (Stage)</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projets / Expériences -->
-    <section id="experiences" class="reveal delay-100">
-        <div class="flex items-center gap-4 mb-10">
-            <span class="text-5xl font-black text-gray-300">02</span>
-            <h2 class="text-4xl font-extrabold uppercase">Expériences Clés</h2>
-        </div>
-        
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            
-            <!-- Carte 1 -->
-            <div class="brutal-border brutal-card flex flex-col h-full hover:bg-orange-600 hover:text-white transition-colors group">
-                <div class="p-6 border-b-2 border-black group-hover:border-white flex justify-between items-center">
-                    <h3 class="text-2xl font-black">Vente & Conseil</h3>
-                    <span class="font-bold border-2 border-black px-2 py-1 text-sm group-hover:border-white">2024</span>
-                </div>
-                <div class="p-6 flex-1 flex flex-col gap-4">
-                    <p class="font-bold text-xl">JD Sports</p>
-                    <p class="font-medium flex-1">Gestion complète de la relation client dans un environnement exigeant. Conseil personnalisé, encaissements et fidélisation.</p>
-                    <div class="flex gap-2 flex-wrap mt-4">
-                        <span class="bg-black text-white px-3 py-1 text-xs font-bold uppercase">Relationnel</span>
-                        <span class="bg-black text-white px-3 py-1 text-xs font-bold uppercase">Commerce</span>
-                    </div>
+                <div class="flex flex-col gap-4 text-xl font-bold">
+                    <a href="mailto:yassine.hanani@etu.univ-grenoble-alpes.fr"
+                        class="flex items-center gap-3 hover:text-orange-600 transition-colors w-fit">
+                        <i data-lucide="mail"></i> yassine.hanani@etu.univ-grenoble-alpes.fr
+                    </a>
+                    <a href="tel:+33767558594"
+                        class="flex items-center gap-3 hover:text-orange-600 transition-colors w-fit">
+                        <i data-lucide="phone"></i> 07 67 55 85 94
+                    </a>
                 </div>
             </div>
 
-            <!-- Carte 2 -->
-            <div class="brutal-border brutal-card flex flex-col h-full hover:bg-black hover:text-white transition-colors group">
-                <div class="p-6 border-b-2 border-black group-hover:border-white flex justify-between items-center">
-                    <h3 class="text-2xl font-black">Gestion Logistique</h3>
-                    <span class="font-bold border-2 border-black px-2 py-1 text-sm group-hover:border-white">2023</span>
-                </div>
-                <div class="p-6 flex-1 flex flex-col gap-4">
-                    <p class="font-bold text-xl">E.Leclerc</p>
-                    <p class="font-medium flex-1">Optimisation des flux de marchandises, réception, gestion des stocks et maintien strict de la chaîne du froid.</p>
-                    <div class="flex gap-2 flex-wrap mt-4">
-                        <span class="bg-orange-600 text-white px-3 py-1 text-xs font-bold uppercase">Rigueur</span>
-                        <span class="bg-orange-600 text-white px-3 py-1 text-xs font-bold uppercase">Organisation</span>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Carte 3 -->
-            <div class="brutal-border brutal-card flex flex-col h-full hover:bg-gray-100 transition-colors group md:col-span-2">
-                <div class="p-6 border-b-2 border-black flex justify-between items-center">
-                    <h3 class="text-2xl font-black">Vente Directe</h3>
-                    <span class="font-bold border-2 border-black px-2 py-1 text-sm">2022</span>
-                </div>
-                <div class="p-6 flex flex-col md:flex-row gap-8 items-start">
-                    <div class="flex-1">
-                        <p class="font-bold text-xl mb-4">Commerce de Proximité</p>
-                        <p class="font-medium text-gray-700">Une expérience fondamentale qui a forgé mon autonomie. Apprentissage de la gestion des imprévus et réponse directe aux besoins locaux en temps réel.</p>
-                    </div>
-                    <div class="flex gap-2 flex-wrap">
-                        <span class="border-2 border-black px-3 py-1 text-xs font-bold uppercase">Autonomie</span>
-                        <span class="border-2 border-black px-3 py-1 text-xs font-bold uppercase">Adaptabilité</span>
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-    </section>
-
-    <!-- Expertise & Langues -->
-    <section id="expertise" class="reveal delay-200">
-        <div class="flex items-center gap-4 mb-10">
-            <span class="text-5xl font-black text-gray-300">03</span>
-            <h2 class="text-4xl font-extrabold uppercase">Expertise & Atouts</h2>
-        </div>
-        
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            
-            <!-- Hard Skills -->
-            <div class="brutal-border brutal-card p-6 flex flex-col gap-4">
-                <div class="w-12 h-12 bg-black text-white rounded-full flex items-center justify-center mb-2">
-                    <i data-lucide="briefcase"></i>
-                </div>
-                <h3 class="font-black text-xl border-b-2 border-black pb-2">Business</h3>
-                <ul class="space-y-2 font-bold text-gray-800">
-                    <li>Relation Client</li>
-                    <li>Techniques de Vente</li>
-                    <li>Gestion de Flux</li>
-                    <li>Bases Finance (STMG)</li>
-                </ul>
-            </div>
-            
-            <!-- Soft Skills -->
-            <div class="brutal-border brutal-card p-6 flex flex-col gap-4">
-                <div class="w-12 h-12 bg-orange-600 text-white rounded-full flex items-center justify-center mb-2">
-                    <i data-lucide="brain"></i>
-                </div>
-                <h3 class="font-black text-xl border-b-2 border-black pb-2">Soft Skills</h3>
-                <ul class="space-y-2 font-bold text-gray-800">
-                    <li>Polyvalence</li>
-                    <li>Adaptabilité</li>
-                    <li>Rigueur Logistique</li>
-                    <li>Travail d'équipe</li>
-                </ul>
-            </div>
-
-            <!-- Langues -->
-            <div class="brutal-border brutal-card p-6 flex flex-col gap-4 md:col-span-2">
-                <div class="w-12 h-12 border-2 border-black rounded-full flex items-center justify-center mb-2">
-                    <i data-lucide="languages"></i>
-                </div>
-                <h3 class="font-black text-xl border-b-2 border-black pb-2">Langues (Atout Majeur)</h3>
-                <div class="grid grid-cols-2 gap-4 mt-2">
-                    <div class="flex flex-col">
-                        <span class="text-2xl mb-1">🇮🇹</span>
-                        <span class="font-black">Italien</span>
-                        <span class="text-sm font-bold text-gray-500">Natif / Maternel</span>
-                    </div>
-                    <div class="flex flex-col">
-                        <span class="text-2xl mb-1">🇫🇷</span>
-                        <span class="font-black">Français</span>
-                        <span class="text-sm font-bold text-gray-500">Courant / Natif</span>
-                    </div>
-                    <div class="flex flex-col">
-                        <span class="text-2xl mb-1">🇬🇧</span>
-                        <span class="font-black">Anglais</span>
-                        <span class="text-sm font-bold text-orange-600">B2 / Universitaire</span>
-                    </div>
-                    <div class="flex flex-col">
-                        <span class="text-2xl mb-1">🇸🇦</span>
-                        <span class="font-black">Arabe</span>
-                        <span class="text-sm font-bold text-gray-500">Notions de Base</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Centres d'Intérêt -->
-        <h3 class="text-2xl font-extrabold uppercase mt-12 mb-6">Centres d'Intérêt</h3>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div class="brutal-border brutal-card p-4 flex items-center gap-3 bg-white">
-                <span class="text-3xl">⚽</span>
-                <span class="font-bold">Football</span>
-            </div>
-            <div class="brutal-border brutal-card p-4 flex items-center gap-3 bg-white">
-                <span class="text-3xl">💪</span>
-                <span class="font-bold">Musculation</span>
-            </div>
-            <div class="brutal-border brutal-card p-4 flex items-center gap-3 bg-white">
-                <span class="text-3xl">👕</span>
-                <span class="font-bold">Mode</span>
-            </div>
-            <div class="brutal-border brutal-card p-4 flex items-center gap-3 bg-white">
-                <span class="text-3xl">🌍</span>
-                <span class="font-bold leading-tight">Échanges<br>Linguistiques</span>
-            </div>
-        </div>
-    </section>
-
-</main>
-
-<!-- Contact & Footer -->
-<footer id="contact" class="w-full bg-black text-white mt-12 border-t-8 border-orange-600 reveal delay-300">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 flex flex-col md:flex-row justify-between items-start gap-12">
-        <div class="flex-1">
-            <h2 class="text-5xl font-extrabold tracking-tight mb-6">Travaillons<br>Ensemble</h2>
-            <p class="text-gray-400 text-lg max-w-md font-medium mb-8">
-                Je suis actuellement à la recherche d'un <strong class="text-white">job étudiant (temps plein jusqu'en septembre, puis week-ends)</strong> ainsi que d'un <strong class="text-white">stage pour avril 2027</strong>. N'hésitez pas à me contacter.
-            </p>
-            <div class="flex flex-col gap-4 text-xl font-bold">
-                <a href="mailto:yassine.hanani@etu.univ-grenoble-alpes.fr" class="flex items-center gap-3 hover:text-orange-600 transition-colors w-fit">
-                    <i data-lucide="mail"></i> yassine.hanani@etu.univ-grenoble-alpes.fr
+            <div class="flex flex-col gap-4 text-left md:text-right">
+                <h3 class="text-2xl font-bold mb-2">Réseaux Pro</h3>
+                <a href="https://www.linkedin.com/in/yassine-hanani-b854333a6/" target="_blank"
+                    class="hover:text-orange-600 font-bold uppercase tracking-wider text-xl flex items-center gap-2 justify-start md:justify-end">
+                    LinkedIn <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
                 </a>
-                <a href="tel:+33767558594" class="flex items-center gap-3 hover:text-orange-600 transition-colors w-fit">
-                    <i data-lucide="phone"></i> 07 67 55 85 94
-                </a>
+
             </div>
         </div>
-        
-        <div class="flex flex-col gap-4 text-left md:text-right">
-            <h3 class="text-2xl font-bold mb-2">Réseaux Pro</h3>
-            <a href="#" class="hover:text-orange-600 font-bold uppercase tracking-wider text-xl flex items-center gap-2 justify-start md:justify-end">
-                LinkedIn <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
-            </a>
-            <a href="#" class="hover:text-orange-600 font-bold uppercase tracking-wider text-xl flex items-center gap-2 justify-start md:justify-end">
-                GitHub <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
-            </a>
-        </div>
-    </div>
-    
-    <div class="border-t border-gray-800 py-6 text-center text-gray-500 font-bold text-sm uppercase flex flex-col md:flex-row justify-center items-center gap-2">
-        <span>© 2026 Yassine HANANI. Tous droits réservés.</span>
-        <span class="hidden md:inline">•</span>
-        <span>Basé à Grenoble, France. (Né en Italie)</span>
-    </div>
-</footer>
 
-<!-- Scripts -->
-<script src="js/script.js"></script>
+        <div
+            class="border-t border-gray-800 py-6 text-center text-gray-500 font-bold text-sm uppercase flex flex-col md:flex-row justify-center items-center gap-2">
+            <span>© 2026 Yassine HANANI. Tous droits réservés.</span>
+            <span class="hidden md:inline">•</span>
+            <span>Basé à Grenoble, France.</span>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
 </body>
+
 </html>
